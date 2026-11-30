@@ -1,0 +1,13 @@
+=========================================
+       SERVER LOG SUMMARY REPORT         
+=========================================
+Total Critical/Error Events : 3
+First Error Recorded At     : 2026-11-30 09:25:12
+Latest Error Recorded At    : 2026-11-30 10:05:33
+-----------------------------------------
+DETAILED ERROR LOGS:
+-----------------------------------------
+[2026-11-30 09:25:12] [ERROR] - Database connection failed
+[2026-11-30 09:42:18] [CRITICAL] - Disk space critically low on /dev/sda1
+[2026-11-30 10:05:33] [ERROR] - Timeout while fetching API response
+=========================================

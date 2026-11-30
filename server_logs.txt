@@ -1,0 +1,7 @@
+2026-11-30 09:15:10 INFO Server started successfully
+2026-11-30 09:20:45 WARNING High memory usage detected (82%)
+2026-11-30 09:25:12 ERROR Database connection failed
+2026-11-30 09:30:00 INFO User login: admin
+2026-11-30 09:42:18 CRITICAL Disk space critically low on /dev/sda1
+2026-11-30 10:05:33 ERROR Timeout while fetching API response
+2026-11-30 10:15:00 INFO Scheduled backup completed
